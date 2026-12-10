@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# macOS / éditeurs
+.DS_Store
+.vscode/
+.idea/
+
+# Fichiers générés par l'extension VS Code "modernize" (télémétrie locale)
+.github/modernize/
+
+# Secrets éventuels (Wi-Fi ESP32, tokens…)
+.env
+secrets.h
